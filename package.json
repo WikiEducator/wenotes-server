@@ -11,7 +11,8 @@
   "dependencies": {
     "faye": "1.1.x",
     "log": "1.4.0",
-    "node-static": "0.7.x"
+    "node-static": "0.7.x",
+    "cradle": "0.7.1"
   },
   "engine": "node >= 4.4.3"
 }

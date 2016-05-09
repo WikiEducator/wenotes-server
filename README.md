@@ -1,6 +1,7 @@
 # WEnotes-server
 
-This is a simple NodeJS-based web and [Faye](http://faye.jcoglan.com)server used for WEnotes. Its main purpose is to allow WEnotes
+This is a simple NodeJS-based web and [Faye](http://faye.jcoglan.com)
+server used for WEnotes. Its main purpose is to allow WEnotes
 clients to subscribe to topics (channels, tags, rooms) of
 interest.
 

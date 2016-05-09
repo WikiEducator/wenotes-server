@@ -1,0 +1,19 @@
+{
+  "url": "http://user:pass@account.iriscouch.com:5984",
+  "localcouch": "http://userl:passl@127.0.0.1:5984",
+  "db": "databasename",
+  "dbfeeds": "feedsdatabase",
+  "dbvotes":  "votesdatabase",
+  "avatars": "avatarsdatabase",
+  "log": {
+	  "couchwatch": {
+		  "level": 7,
+		  "file": "/tmp/couchwatch.txt"
+	  }
+  },
+  "fayeurl": "http://your.faye.server/faye",
+  "fayepass": "secret string to restrict posting",
+  "moodleuser": "username",
+  "moodlepass": "password"
+  "tags": ["wikieducator", "ocl4ed", "oeru", "ast1000"]
+}

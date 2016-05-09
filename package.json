@@ -1,0 +1,18 @@
+{
+  "name": "WEnotes-server",
+  "version": "1.0.0",
+  "description": "WEnotes Faye (Bayeux) Server",
+  "author": "Jim Tittsler <jimt@OnJapan.net>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://git.gitorious.org/wikieducator/wenotes.git"
+  },
+  "dependencies": {
+    "faye": "1.1.x",
+    "log": "1.4.0",
+    "node-static": "0.7.x"
+  },
+  "engine": "node >= 4.4.3"
+}
+

@@ -16,7 +16,7 @@ var util = require('util'),
     url = require('url'),
     faye = require('faye'),
     cradle = require('cradle'),
-    options = require('./options.json');
+    options = require('../options.json');
 
 var log = new Log(options.log.server.level,
               fs.createWriteStream(options.log.server.file, {

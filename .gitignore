@@ -18,4 +18,5 @@ sag*
 # don't include the configuration file
 options.json
 tools/docopt
-
+# or ad hoc backups
+*.bak

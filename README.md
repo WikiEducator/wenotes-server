@@ -1,3 +1,7 @@
+>[!IMPORTANT]
+>This server is no longer used. WEnotes >= 0.9.0 does not use CouchDB or
+>the Faye pubsub system.
+
 # WEnotes-server
 
 This is a simple NodeJS-based web and [Faye](http://faye.jcoglan.com)
